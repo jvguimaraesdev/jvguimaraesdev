@@ -1,6 +1,6 @@
 <!--ANIMAÇÃO-->
   <p align="center">
-      <img src="https://readme-typing-svg.herokuapp.com?color=00CCAD&size=30&center=true&vcenter=true&width=700&speed=40&pause=400&lines=Hello,+I'm+Jo%C3%A3o+Guimar%C3%A3es!">
+      <img src="https://readme-typing-svg.herokuapp.com?color=00CCAD&size=35&center=true&vcenter=true&width=700&speed=40&pause=400&lines=Hello,+I'm+Jo%C3%A3o+Guimar%C3%A3es!">
   </p>
 
 <!--ATUAÇÃO-->
@@ -9,7 +9,7 @@
 
 <!--SOBRE MIM-->
 
-  <h2>👤| About me:</h2>
+  <h2>About me</h2>
   
   <p>
     <strong>EN:</strong>
@@ -24,7 +24,7 @@
   </p>
   
 <!--HABILIDADES-->
-  <h2>🛠️| Skills:</h2>
+  <h2>Skills</h2>
   
   <table align="center">
     
@@ -48,14 +48,14 @@
 
 <!--PROJETOS-->
 
-  <h2>📂| My Projects:</h2>
+  <h2>My Projects</h2>
     <p>
       In production, they will be available soon...
     </p>
     
 <!--CONTATO-->
   
-  <h2>📬| Contact:</h2>
+  <h2>Contact</h2>
 
   <p>
   <a href="mailto:jvguimaraes.dev@gmail.com">
