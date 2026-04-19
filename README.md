@@ -1,13 +1,14 @@
-<!--ANIMAÇÃO-->
+<!-- ANIMAÇÃO -->
+
   <p align="center">
-      <img src="https://readme-typing-svg.herokuapp.com?color=00CCAD&size=35&center=true&vcenter=true&width=700&speed=40&pause=400&lines=Hello,+I'm+Jo%C3%A3o+Guimar%C3%A3es!">
+    <img src="https://readme-typing-svg.herokuapp.com?color=00CCAD&size=35&center=true&vcenter=true&width=700&speed=40&pause=400&lines=Hello,+I'm+Jo%C3%A3o+Guimar%C3%A3es!">
   </p>
 
-<!--ATUAÇÃO-->
+<!-- ATUAÇÃO -->
 
   <h2 align="center">👨‍💻| Front-End Developer</h2>
 
-<!--SOBRE MIM-->
+<!-- SOBRE MIM -->
 
   <h2>About me</h2>
   
@@ -23,36 +24,61 @@
       e Desenvolvimento de Sistemas e desenvolvendo projetos práticos para aprimorar minhas habilidades.
   </p>
   
-<!--HABILIDADES-->
-  <h2>Skills</h2>
+<!-- HABILIDADES -->
   
-  <table align="center">
-    
+  <h2>Skills</h2>
+
+  <br>
+
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+  </p>
+
+<!-- MAIS USADOS -->
+  
+  <br>
+
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvguimaraesdev&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
+  </p>
+
+<!-- MINHA ATIVIDADE -->
+
+  <br>
+
+  <h2>My Activity</h2>
+
+<table align="center">
   <tr>
-    <th align="center">Languages</th>
-    <th align="center">Tools</th> </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1c1c1c">
+    <td valign="middle" align="center">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
     </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+    <td valign="middle" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jvguimaraesdev&theme=tokyonight" width="480"/>
     </td>
   </tr>
-    
-  </table>
+</table>
 
-<!--PROJETOS-->
+<!-- MEUS PROJETOS -->
 
   <h2>My Projects</h2>
-    <p>
-      In production, they will be available soon...
-    </p>
-    
+
+  <h3>👻| Ghost Films</h3>
+  <p>Interactive horror movie catalog with login simulation and dynamic user interactions.</p>
+
+  <p>
+  👉 <a href="https://github.com/jvguimaraesdev/ghost-films-catalog">ghost-films-catalog</a>
+  </p>
+
+  <hr> 
+  
+  <h3>🐱| Siamese Cat Companion</h3>
+  <p>Interactive virtual cat built with HTML, CSS, and JavaScript, reacting to user actions in real time.</p>
+
+  <p>
+  👉 <a href="https://github.com/jvguimaraesdev/siamese-cat-companion">siamese-cat-companion</a>
+  </p>
+
 <!--CONTATO-->
   
   <h2>Contact</h2>
@@ -66,7 +92,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   
-  <a href="https://github.com/JVGuimaraesDev" target="_blank">
+  <a href="https://github.com/jvguimaraesdev" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   </p>
