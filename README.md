@@ -35,8 +35,6 @@
   </p>
 
 <!-- MAIS USADOS -->
-  
-  <br>
 
   <p align="center">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvguimaraesdev&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
@@ -44,9 +42,9 @@
 
 <!-- MINHA ATIVIDADE -->
 
-  <br>
-
   <h2>My Activity</h2>
+
+  <br>
 
 <table align="center">
   <tr>
