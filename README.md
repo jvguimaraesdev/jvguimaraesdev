@@ -31,9 +31,11 @@
   <br>
 
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode"/>
   </p>
 
+  <hr>
+  
 <!-- MAIS USADOS -->
 
   <p align="center">
@@ -46,13 +48,13 @@
 
   <br>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td valign="middle" align="center">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
     </td>
     <td valign="middle" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jvguimaraesdev&theme=tokyonight" width="480"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=jvguimaraesdev&theme=tokyonight&hide_border=true&background=0d1117&stroke=00CCAD&ring=00CCAD&fire=00CCAD&currStreakLabel=00CCAD" width="100%"/>
     </td>
   </tr>
 </table>
