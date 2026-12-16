@@ -71,13 +71,6 @@
   </p>
 
   <hr> 
-  
-  <h3>🐱| Siamese Cat Companion</h3>
-  <p>Interactive virtual cat built with HTML, CSS, and JavaScript, reacting to user actions in real time.</p>
-
-  <p>
-  👉 <a href="https://github.com/jvguimaraesdev/siamese-cat-companion">siamese-cat-companion</a>
-  </p>
 
 <!--CONTATO-->
   
